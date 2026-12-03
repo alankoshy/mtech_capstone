@@ -1,0 +1,23 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex*
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments & caches
+.venv/
+venv/
+ENV/
+.cache/
+.huggingface/
